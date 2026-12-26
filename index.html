@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تِك دايلي — يوميًا معلومة تقنية</title>
+  <style>
+    :root { color-scheme: dark; --ink:#f2f7ff; --muted:#a9b8cf; --cyan:#5eead4; --blue:#7aa5ff;
+            --grad:linear-gradient(135deg,#5eead4,#7aa5ff); --border:rgba(126,165,208,.22);
+            --card:rgba(18,28,46,.82); }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { min-height:100vh; direction:rtl; text-align:right; font-family:"Segoe UI",Tahoma,Arial,sans-serif;
+           color:var(--ink); background:
+           radial-gradient(1100px 700px at 88% -8%, rgba(35,87,142,.55) 0, transparent 55%),
+           radial-gradient(900px 700px at -12% 108%, rgba(20,95,90,.5) 0, transparent 55%), #070d1a; }
+    .wrap { max-width:980px; margin:0 auto; padding:28px 20px 48px; }
+    header { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px; margin-bottom:52px; }
+    .brand { display:flex; gap:11px; align-items:center; color:var(--cyan); font-weight:800; font-size:17px; letter-spacing:.2px; }
+    .mark { display:inline-flex; width:38px; height:38px; border-radius:12px; align-items:center; justify-content:center;
+            background:var(--grad); color:#06111f; font-size:22px; box-shadow:0 8px 22px rgba(94,234,212,.25); }
+    nav a { color:var(--muted); text-decoration:none; margin-right:18px; font-size:14px; transition:color .2s; }
+    nav a:hover { color:var(--cyan); }
+    .hero { text-align:center; margin-bottom:56px; animation:fade .7s ease; }
+    .badge { display:inline-flex; align-items:center; gap:7px; border:1px solid rgba(94,234,212,.35);
+             background:rgba(94,234,212,.08); color:var(--cyan); border-radius:999px; padding:6px 14px; font-size:13px; font-weight:700; margin-bottom:22px; }
+    .dot { width:7px; height:7px; border-radius:50%; background:var(--cyan); box-shadow:0 0 0 4px rgba(94,234,212,.18); }
+    h1 { font-size:clamp(30px,6vw,54px); line-height:1.3; margin-bottom:18px; }
+    h1 .grad { background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .lead { color:var(--muted); font-size:18px; line-height:1.9; max-width:640px; margin:0 auto 28px; }
+    .cta { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+    .btn { display:inline-flex; align-items:center; gap:8px; border-radius:14px; padding:13px 24px; font-weight:800; font-size:15px;
+           text-decoration:none; color:#06111f; background:var(--grad); box-shadow:0 10px 28px rgba(94,234,212,.22); transition:transform .15s, filter .15s; }
+    .btn:hover { filter:brightness(1.08); transform:translateY(-2px); }
+    .btn.ghost { background:transparent; color:var(--ink); border:1px solid #355071; box-shadow:none; }
+    .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:18px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:22px; padding:28px;
+            backdrop-filter:blur(10px); transition:transform .18s, border-color .18s; animation:fade .7s ease; }
+    .card:hover { transform:translateY(-4px); border-color:rgba(94,234,212,.4); }
+    .ico { font-size:32px; display:block; margin-bottom:14px; }
+    .card h3 { font-size:18px; margin-bottom:8px; }
+    .card p { color:var(--muted); line-height:1.85; font-size:14.5px; }
+    footer { text-align:center; color:#7f93ad; font-size:13px; margin-top:56px; line-height:2; }
+    footer a { color:#8cddd5; text-decoration:none; }
+    @keyframes fade { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:none; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><span class="mark">↯</span><span>تِك دايلي · يوميًا معلومة تقنية</span></div>
+      <nav>
+        <a href="./privacy.html">الخصوصية</a>
+        <a href="./terms.html">الشروط</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="badge"><span class="dot"></span>محتوى تقني قصير · بالذكاء الاصطناعي</span>
+      <h1>معلومة تقنية جديدة <span class="grad">كل يوم</span></h1>
+      <p class="lead">مقاطع عربية قصيرة (20–30 ثانية) عن الأمن والخصوصية والإنتاجية، بصوت آلي واضح، تنشرها على حسابك في تيك توك بعد تفويضك.</p>
+      <div class="cta">
+        <a class="btn" href="./privacy.html">🔐 كيف نحافظ على خصوصيتك</a>
+        <a class="btn ghost" href="./terms.html">شروط الاستخدام</a>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="card">
+        <span class="ico">⚡</span>
+        <h3>قصيرة وسريعة</h3>
+        <p>مقاطع مركزة تشرح معلومة تقنية واحدة بأسلوب مبسط، مثالية لتيك توك.</p>
+      </div>
+      <div class="card">
+        <span class="ico">🎙️</span>
+        <h3>صوت آلي طبيعي</h3>
+        <p>تعليق صوتي عربي واضح يُنشأ آليًا، والمحتوى موسوم كمولَّد بالذكاء الاصطناعي.</p>
+      </div>
+      <div class="card">
+        <span class="ico">📅</span>
+        <h3>نشر يومي منتظم</h3>
+        <p>مقطع جديد في وقت ثابت يوميًا، ولا يُنشر أي شيء إلا بعد موافقتك الصريحة.</p>
+      </div>
+    </section>
+
+    <footer>
+      تِك دايلي · أداة شخصية تعمل عبر واجهة المحتوى الرسمية من TikTok.<br>
+      <a href="./privacy.html">سياسة الخصوصية</a> · <a href="./terms.html">شروط الاستخدام</a>
+    </footer>
+  </div>
+</body>
+</html>
